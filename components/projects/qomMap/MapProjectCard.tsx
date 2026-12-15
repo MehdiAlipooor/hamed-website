@@ -2,12 +2,17 @@ import Image from "next/image";
 import Link from "next/link";
 import type { MapProject } from "../mapProjects";
 
-export function MapProjectCard({ project }: { project: MapProject }) {
-  return (
-    <Link
-      href="/projects"
-      className="qom-map-card group block w-[min(56vw,8.75rem)] overflow-hidden rounded-lg bg-surface-dark shadow-[0_18px_44px_rgba(15,20,28,0.32)] transition-transform duration-300 hover:-translate-y-1 sm:w-[8.25rem]"
-    >
+const cardClassName =
+  "qom-map-card group block w-[min(56vw,8.75rem)] overflow-hidden rounded-lg bg-surface-dark shadow-[0_18px_44px_rgba(15,20,28,0.32)] transition-transform duration-300 hover:-translate-y-1 sm:w-[8.25rem]";
+
+export function MapProjectCard({
+  project,
+  layout = "map",
+}: {
+  project: MapProject;
+  layout?: "map" | "grid";
+}) {
+  const body = (
       <div className="relative aspect-[4/5] w-full">
         <Image
           src={project.image}
@@ -28,6 +33,24 @@ export function MapProjectCard({ project }: { project: MapProject }) {
           </p>
         </div>
       </div>
+  );
+
+  if (layout === "grid") {
+    return (
+      <a
+        href={project.href}
+        target="_blank"
+        rel="noopener noreferrer"
+        className={cardClassName}
+      >
+        {body}
+      </a>
+    );
+  }
+
+  return (
+    <Link href="/projects" prefetch={false} className={cardClassName}>
+      {body}
     </Link>
   );
 }

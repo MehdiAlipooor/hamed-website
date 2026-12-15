@@ -1,11 +1,11 @@
 import { ContactCtaSection } from "@/components/contact/ContactCtaSection";
 import { NovinNosazFooter } from "@/components/footer/NovinNosazFooter";
-import { QomProjectsMapSection } from "@/components/projects/QomProjectsMapSection";
+import { ProjectsPageContent } from "@/components/projects/ProjectsPageContent";
 
 export default function ProjectsPage() {
   return (
     <main className="min-h-screen bg-surface-light">
-      <QomProjectsMapSection />
+      <ProjectsPageContent />
       <ContactCtaSection />
       <NovinNosazFooter />
     </main>

@@ -5,6 +5,7 @@ import { Canvas } from "@react-three/fiber";
 import { MAP_PROJECTS } from "../mapProjects";
 import { MapProjectOverlay } from "./MapProjectOverlay";
 import type { ProjectScreenPosition } from "./mapOverlayTypes";
+import { GlRendererCleanup } from "./GlRendererCleanup";
 import { QomMapScene } from "./QomMapScene";
 
 function createInitialPositions(): ProjectScreenPosition[] {
@@ -19,9 +20,14 @@ export function QomMapCanvas() {
       <Canvas
         className="qom-map-canvas"
         camera={{ position: [160, 95, 4_350], fov: 62, near: 10, far: 50_000 }}
-        dpr={[1, 1.75]}
-        gl={{ antialias: true, alpha: true }}
+        dpr={[1, 1.5]}
+        gl={{
+          antialias: true,
+          alpha: true,
+          powerPreference: "high-performance",
+        }}
       >
+        <GlRendererCleanup />
         <color attach="background" args={["#f2f4f7"]} />
         <fog attach="fog" args={["#f2f4f7", 700, 5_800]} />
         <ambientLight intensity={0.85} />
