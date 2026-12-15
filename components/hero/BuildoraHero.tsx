@@ -2,6 +2,7 @@
 
 import { useRef } from "react";
 import { AnimatedIntro } from "@/components/intro/AnimatedIntro";
+import { NovinNosazFooter } from "@/components/footer/NovinNosazFooter";
 import { GroundedProjectsSection } from "@/components/projects/GroundedProjectsSection";
 import { themeColors } from "@/lib/theme";
 import heroImage from "@/sources/hero.jpg";
@@ -135,6 +136,7 @@ export function BuildoraHero() {
         <AnimatedIntro />
       </section>
       <GroundedProjectsSection />
+      <NovinNosazFooter />
     </>
   );
 }

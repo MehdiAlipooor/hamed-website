@@ -18,6 +18,7 @@ export function GroundedProjectsSection() {
 
   return (
     <section
+      id="projects"
       className="grounded-projects w-full"
       aria-label="Featured projects"
     >
