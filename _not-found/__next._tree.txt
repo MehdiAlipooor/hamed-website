@@ -1,4 +1,4 @@
-:HL["/hamed-website/_next/static/chunks/3ki813noazydj.css","style"]
+:HL["/hamed-website/_next/static/chunks/06a-17vncebmv.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"_itmel6FeBiG0cK7U79wH","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"ByEfseZJEpT5Wej6p3WkC","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
