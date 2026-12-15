@@ -1,0 +1,109 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": { "kind": "boundary" },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [50.72, 34.58],
+            [50.82, 34.56],
+            [50.94, 34.58],
+            [51.02, 34.64],
+            [51.0, 34.72],
+            [50.9, 34.74],
+            [50.78, 34.72],
+            [50.7, 34.66],
+            [50.72, 34.58]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road", "name": "Imam Khomeini" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [50.82, 34.6],
+          [50.86, 34.64],
+          [50.88, 34.68]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [50.76, 34.66],
+          [50.84, 34.66],
+          [50.94, 34.66]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [50.86, 34.58],
+          [50.86, 34.64],
+          [50.86, 34.72]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [50.8, 34.62],
+          [50.88, 34.63],
+          [50.96, 34.65]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [50.78, 34.7],
+          [50.86, 34.69],
+          [50.94, 34.68]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [50.92, 34.6],
+          [50.9, 34.64],
+          [50.88, 34.7]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": { "kind": "road" },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [50.74, 34.64],
+          [50.78, 34.67],
+          [50.82, 34.7]
+        ]
+      }
+    }
+  ]
+}

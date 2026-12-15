@@ -1,5 +1,8 @@
 @import "tailwindcss";
 @import "./projects.css";
+@import "./project-process.css";
+@import "./contact-cta.css";
+@import "./qom-map.css";
 
 :root {
   --surface-light: #f2f4f7;

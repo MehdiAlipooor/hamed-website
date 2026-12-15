@@ -1,0 +1,96 @@
+/* Contact CTA — Quarrow-inspired, site palette (--ink / --ink-on-dark / --hero-accent) */
+
+.contact-cta {
+  background: var(--ink);
+  color: var(--ink-on-dark);
+}
+
+.contact-cta-inner {
+  display: flex;
+  min-height: min(88vh, 52rem);
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 3rem;
+  padding: 3rem 5vw 3.5rem;
+}
+
+@media (min-width: 768px) {
+  .contact-cta-inner {
+    padding-top: 4rem;
+    padding-bottom: 4.5rem;
+    gap: 4rem;
+  }
+}
+
+.contact-cta-heading {
+  margin: 0;
+  max-width: 14ch;
+  font-size: clamp(2.75rem, 9.5vw, 6.5rem);
+  font-weight: 600;
+  line-height: 0.94;
+  letter-spacing: -0.035em;
+}
+
+.contact-cta-heading-outline {
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1.5px var(--ink-on-dark);
+  color: transparent;
+  paint-order: stroke fill;
+}
+
+@media (min-width: 768px) {
+  .contact-cta-heading-outline {
+    -webkit-text-stroke-width: 2px;
+  }
+}
+
+.contact-cta-foot {
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+@media (min-width: 1024px) {
+  .contact-cta-foot {
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 3rem;
+  }
+}
+
+.contact-cta-description {
+  margin: 0;
+  max-width: 26rem;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: color-mix(in srgb, var(--ink-on-dark) 82%, transparent);
+}
+
+.contact-cta-channels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.25rem;
+  margin: 0;
+  font-family: var(--font-mono), ui-monospace, monospace;
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.contact-cta-channels a {
+  color: var(--ink-on-dark);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.contact-cta-channels a:hover {
+  color: var(--hero-accent);
+}
+
+.contact-cta-channels .contact-cta-sep {
+  color: color-mix(in srgb, var(--ink-on-dark) 45%, transparent);
+  user-select: none;
+}

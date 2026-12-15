@@ -2,8 +2,10 @@
 
 import { useRef } from "react";
 import { AnimatedIntro } from "@/components/intro/AnimatedIntro";
+import { ContactCtaSection } from "@/components/contact/ContactCtaSection";
 import { NovinNosazFooter } from "@/components/footer/NovinNosazFooter";
-import { GroundedProjectsSection } from "@/components/projects/GroundedProjectsSection";
+import { QomProjectsMapSection } from "@/components/projects/QomProjectsMapSection";
+import { ProjectProcessSection } from "@/components/services/ProjectProcessSection";
 import { themeColors } from "@/lib/theme";
 import heroImage from "@/sources/hero.jpg";
 import { useHeroScroll } from "./useHeroScroll";
@@ -135,7 +137,9 @@ export function BuildoraHero() {
       >
         <AnimatedIntro />
       </section>
-      <GroundedProjectsSection />
+      <ProjectProcessSection />
+      <QomProjectsMapSection />
+      <ContactCtaSection />
       <NovinNosazFooter />
     </>
   );

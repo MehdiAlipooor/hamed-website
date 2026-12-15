@@ -1,0 +1,100 @@
+/* P-300 · How a project runs — uses site :root palette */
+
+.project-process {
+  background: var(--surface-light);
+}
+
+.project-process-track {
+  position: relative;
+}
+
+.project-process-sticky {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  overflow: hidden;
+}
+
+.project-process-grid {
+  display: grid;
+  height: 100%;
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 1024px) {
+  .project-process-grid {
+    grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr);
+  }
+}
+
+.project-process-copy {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 2.5rem 1.5rem 2rem;
+  background: var(--surface-light);
+}
+
+@media (min-width: 768px) {
+  .project-process-copy {
+    padding: 3rem 5vw;
+  }
+}
+
+.project-process-visual {
+  position: relative;
+  min-height: 42vh;
+  background: var(--surface-dark);
+}
+
+@media (min-width: 1024px) {
+  .project-process-visual {
+    min-height: 100%;
+  }
+}
+
+.process-visual-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 0.65s ease;
+}
+
+.process-visual-layer.is-active {
+  opacity: 1;
+}
+
+.process-headline {
+  margin: 0;
+  max-width: 11ch;
+  font-size: clamp(2.75rem, 7vw, 4.75rem);
+  font-weight: 500;
+  line-height: 0.95;
+  letter-spacing: -0.03em;
+  color: var(--ink);
+}
+
+.process-copy-fade {
+  animation: process-copy-fade 0.55s ease-out both;
+}
+
+@keyframes process-copy-fade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .process-copy-fade {
+    animation: none;
+  }
+
+  .process-visual-layer {
+    transition: none;
+  }
+}
