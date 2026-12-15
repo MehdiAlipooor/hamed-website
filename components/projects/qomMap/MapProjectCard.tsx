@@ -1,12 +1,11 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { MapProject } from "../mapProjects";
 
 export function MapProjectCard({ project }: { project: MapProject }) {
   return (
-    <a
-      href={project.href}
-      target="_blank"
-      rel="noopener noreferrer"
+    <Link
+      href="/projects"
       className="qom-map-card group block w-[min(56vw,8.75rem)] overflow-hidden rounded-lg bg-surface-dark shadow-[0_18px_44px_rgba(15,20,28,0.32)] transition-transform duration-300 hover:-translate-y-1 sm:w-[8.25rem]"
     >
       <div className="relative aspect-[4/5] w-full">
@@ -29,6 +28,6 @@ export function MapProjectCard({ project }: { project: MapProject }) {
           </p>
         </div>
       </div>
-    </a>
+    </Link>
   );
 }
