@@ -15,9 +15,10 @@
   width: 100%;
   height: 100%;
   touch-action: pan-y;
-  cursor: grab;
 }
 
-.qom-map-canvas.is-dragging {
-  cursor: grabbing;
+@media (max-width: 767px) {
+  .qom-map-overlay-card .qom-map-card {
+    box-shadow: 0 16px 40px rgba(15, 20, 28, 0.28);
+  }
 }

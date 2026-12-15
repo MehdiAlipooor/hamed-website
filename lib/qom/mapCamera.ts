@@ -8,16 +8,6 @@ const endLookAt = new THREE.Vector3(0, -320, 0);
 
 const _position = new THREE.Vector3();
 const _lookAt = new THREE.Vector3();
-const _orbitOffset = new THREE.Vector3();
-const _orbitSpherical = new THREE.Spherical();
-
-/** User drag orbit around the scroll-interpolated look-at target (radians). */
-let orbitAzimuth = 0;
-let orbitPolar = 0;
-
-const ORBIT_AZIMUTH_LIMIT = Math.PI * 0.62;
-const ORBIT_POLAR_LIMIT = 0.2;
-const ORBIT_DRAG_SENSITIVITY = 0.0042;
 
 export function easeInOutCubic(t: number) {
   return t < 0.5 ? 4 * t * t * t : 1 - (-2 * t + 2) ** 3 / 2;
@@ -36,19 +26,6 @@ export function getMapScrollProgress(): number {
   return THREE.MathUtils.clamp(traveled / scrollable, 0, 1);
 }
 
-export function addMapOrbitDrag(deltaX: number, deltaY: number) {
-  orbitAzimuth = THREE.MathUtils.clamp(
-    orbitAzimuth - deltaX * ORBIT_DRAG_SENSITIVITY,
-    -ORBIT_AZIMUTH_LIMIT,
-    ORBIT_AZIMUTH_LIMIT,
-  );
-  orbitPolar = THREE.MathUtils.clamp(
-    orbitPolar - deltaY * ORBIT_DRAG_SENSITIVITY * 0.4,
-    -ORBIT_POLAR_LIMIT,
-    ORBIT_POLAR_LIMIT,
-  );
-}
-
 export function applyMapCameraRise(
   camera: THREE.PerspectiveCamera,
   scrollProgress: number,
@@ -57,16 +34,6 @@ export function applyMapCameraRise(
 
   _position.lerpVectors(startPosition, endPosition, t);
   _lookAt.lerpVectors(startLookAt, endLookAt, t);
-
-  _orbitOffset.copy(_position).sub(_lookAt);
-  _orbitSpherical.setFromVector3(_orbitOffset);
-  _orbitSpherical.theta += orbitAzimuth;
-  _orbitSpherical.phi = THREE.MathUtils.clamp(
-    _orbitSpherical.phi + orbitPolar,
-    0.14,
-    Math.PI / 2 - 0.07,
-  );
-  _position.setFromSpherical(_orbitSpherical).add(_lookAt);
 
   camera.position.copy(_position);
   camera.fov = THREE.MathUtils.lerp(62, 36, t);
