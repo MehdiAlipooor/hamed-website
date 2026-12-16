@@ -1,7 +1,4 @@
-import type { StaticImageData } from "next/image";
-import processImage1 from "@/sources/services/srevices (1).webp";
-import processImage2 from "@/sources/services/srevices (2).webp";
-import processImage3 from "@/sources/services/srevices (3).webp";
+import { MEDIA, type SiteImage } from "@/lib/media";
 
 export const PROCESS_SECTION_LABEL = "پ-۳۰۰ · مسیر اجرای پروژه";
 
@@ -11,7 +8,7 @@ export type ProcessStage = {
   headline: string;
   title: string;
   description: string;
-  image: StaticImageData;
+  image: SiteImage;
   imageAlt: string;
 };
 
@@ -23,7 +20,7 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: "بازدید و نیازسنجی",
     description:
       "همراه شما زمین را می‌پیماییم، نور و همسایگی را می‌سنجیم و قبل از هر ترسیمی بودجه را مشخص می‌کنیم.",
-    image: processImage1,
+    image: MEDIA.services.service1,
     imageAlt: "طراحی اولیه ساختمان روی میز کار",
   },
   {
@@ -33,7 +30,7 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: "نقشه‌های قابل لمس",
     description:
       "سه چیدمان در مقیاس ۱:۱۰۰، مدل کارتی و یک هزینه ثابت برای ادامه کار.",
-    image: processImage2,
+    image: MEDIA.services.service2,
     imageAlt: "نقشه‌های ساختمانی و مدل مقیاس کوچک",
   },
   {
@@ -43,7 +40,7 @@ export const PROCESS_STAGES: ProcessStage[] = [
     title: "جزئیات هر اتصال",
     description:
       "مجوزها، سپس جزئیات در مقیاس ۱:۲۰ تا پیمانکار همان چیزی را قیمت دهد که ترسیم شده، نه حدس خودش.",
-    image: processImage3,
+    image: MEDIA.services.service3,
     imageAlt: "جزئیات سازه و مصالح ساخت",
   },
 ] as const;

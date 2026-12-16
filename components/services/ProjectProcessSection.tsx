@@ -129,7 +129,7 @@ export function ProjectProcessSection() {
                   className={`process-visual-layer ${index === safeIndex ? "is-active" : ""}`}
                 >
                   <Image
-                    src={item.image}
+                    src={item.image.src}
                     alt={item.imageAlt}
                     fill
                     sizes="(max-width: 1024px) 100vw, 50vw"

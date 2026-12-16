@@ -61,7 +61,8 @@ for (let y = yMin; y <= yMax; y += 1) {
   }
 }
 
-const outPath = path.join(root, "sources", "qom-map-light.jpg");
+const outPath = path.join(root, "public", "images", "maps", "qom-map-light.jpg");
+fs.mkdirSync(path.dirname(outPath), { recursive: true });
 await sharp({
   create: {
     width,

@@ -9,7 +9,8 @@
     "lint": "eslint",
     "map:fetch-qom": "node scripts/fetch-qom-osm.mjs",
     "map:stitch-texture": "node scripts/stitch-qom-map-texture.mjs",
-    "map:build-vector": "node scripts/build-qom-vector-data.mjs"
+    "map:build-vector": "node scripts/build-qom-vector-data.mjs",
+    "images:map-cards": "node scripts/generate-map-card-images.mjs"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.9",

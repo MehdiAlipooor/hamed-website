@@ -5,21 +5,19 @@ import type { MapProject } from "../mapProjects";
 const cardClassName =
   "qom-map-card group block w-[min(56vw,8.75rem)] overflow-hidden rounded-lg bg-surface-dark shadow-[0_18px_44px_rgba(15,20,28,0.32)] transition-transform duration-300 hover:-translate-y-1 sm:w-[8.25rem]";
 
-export function MapProjectCard({
-  project,
-  layout = "map",
-}: {
-  project: MapProject;
-  layout?: "map" | "grid";
-}) {
+export function MapProjectCard({ project }: { project: MapProject }) {
+  const cardImage = project.image.mapCard;
+
   const body = (
       <div className="relative aspect-[4/5] w-full">
         <Image
-          src={project.image}
+          src={cardImage.src}
           alt=""
-          fill
+          width={cardImage.width}
+          height={cardImage.height}
           sizes="132px"
-          className="object-cover"
+          className="h-full w-full object-cover"
+          decoding="async"
         />
         <span className="absolute start-2 top-2 font-mono text-[9px] tracking-wide text-white/90">
           {project.year}
@@ -35,21 +33,8 @@ export function MapProjectCard({
       </div>
   );
 
-  if (layout === "grid") {
-    return (
-      <a
-        href={project.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className={cardClassName}
-      >
-        {body}
-      </a>
-    );
-  }
-
   return (
-    <Link href="/projects" prefetch={false} className={cardClassName}>
+    <Link href={project.href} prefetch={false} className={cardClassName}>
       {body}
     </Link>
   );

@@ -8,7 +8,7 @@ import { NovinNosazFooter } from "@/components/footer/NovinNosazFooter";
 import { QomProjectsMapSection } from "@/components/projects/QomProjectsMapSection";
 import { ProjectProcessSection } from "@/components/services/ProjectProcessSection";
 import { themeColors } from "@/lib/theme";
-import heroImage from "@/sources/sample/image (14).jpg";
+import { MEDIA } from "@/lib/media";
 import { useHeroScroll } from "./useHeroScroll";
 
 const navLinks = [
@@ -20,7 +20,7 @@ const navLinks = [
   { label: "تماس", href: "#contact" },
 ] as const;
 
-const backgroundImage = `url("${heroImage.src}")`;
+const backgroundImage = `url("${MEDIA.hero.src}")`;
 
 const { surfaceLight } = themeColors;
 const sl = { r: 242, g: 244, b: 247 };

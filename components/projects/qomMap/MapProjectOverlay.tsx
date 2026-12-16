@@ -4,6 +4,7 @@ import { useEffect, useRef, type RefObject } from "react";
 import { MAP_PROJECTS } from "../mapProjects";
 import { MapProjectCard } from "./MapProjectCard";
 import type { ProjectScreenPosition } from "./mapOverlayTypes";
+import { preloadMapCardImages } from "./preloadMapCardImages";
 
 const MOBILE_MAX_WIDTH = 767;
 const STACK_STEP_X = 13;
@@ -24,6 +25,10 @@ export function MapProjectOverlay({
 }) {
   const overlayRef = useRef<HTMLDivElement>(null);
   const cardRefs = useRef<(HTMLDivElement | null)[]>([]);
+
+  useEffect(() => {
+    preloadMapCardImages();
+  }, []);
 
   useEffect(() => {
     let frame = 0;

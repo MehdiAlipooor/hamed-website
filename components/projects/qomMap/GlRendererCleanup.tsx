@@ -4,7 +4,7 @@ import { useEffect } from "react";
 import { useThree } from "@react-three/fiber";
 import * as THREE from "three";
 
-/** Release GPU resources when the canvas unmounts (route changes, etc.). */
+/** Dispose scene GPU buffers; let R3F own renderer teardown to avoid double-dispose. */
 export function GlRendererCleanup() {
   const { gl, scene } = useThree();
 
@@ -31,7 +31,7 @@ export function GlRendererCleanup() {
         }
       });
 
-      gl.dispose();
+      scene.clear();
     };
   }, [gl, scene]);
 

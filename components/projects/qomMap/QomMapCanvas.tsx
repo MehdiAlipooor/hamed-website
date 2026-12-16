@@ -1,11 +1,12 @@
 "use client";
 
-import { Suspense, useRef } from "react";
+import { Suspense, useRef, useState } from "react";
 import { Canvas } from "@react-three/fiber";
 import { MAP_PROJECTS } from "../mapProjects";
 import { MapProjectOverlay } from "./MapProjectOverlay";
 import type { ProjectScreenPosition } from "./mapOverlayTypes";
 import { GlRendererCleanup } from "./GlRendererCleanup";
+import { QomMapFallback } from "./QomMapFallback";
 import { QomMapScene } from "./QomMapScene";
 
 function createInitialPositions(): ProjectScreenPosition[] {
@@ -14,17 +15,35 @@ function createInitialPositions(): ProjectScreenPosition[] {
 
 export function QomMapCanvas() {
   const positionsRef = useRef<ProjectScreenPosition[]>(createInitialPositions());
+  const [canvasFailed, setCanvasFailed] = useState(false);
+
+  if (canvasFailed) {
+    return <QomMapFallback />;
+  }
 
   return (
     <div className="relative h-full w-full">
       <Canvas
         className="qom-map-canvas"
         camera={{ position: [160, 95, 4_350], fov: 62, near: 10, far: 50_000 }}
-        dpr={[1, 1.5]}
+        dpr={[1, 1.35]}
         gl={{
           antialias: true,
           alpha: true,
-          powerPreference: "high-performance",
+          powerPreference: "default",
+          failIfMajorPerformanceCaveat: false,
+        }}
+        onCreated={({ gl }) => {
+          const context = gl.getContext();
+          if (!context) {
+            setCanvasFailed(true);
+            return;
+          }
+          const onCreationError = () => setCanvasFailed(true);
+          gl.domElement.addEventListener(
+            "webglcontextcreationerror",
+            onCreationError,
+          );
         }}
       >
         <GlRendererCleanup />

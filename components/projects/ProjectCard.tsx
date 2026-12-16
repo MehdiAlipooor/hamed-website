@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 import type { ExploreAllItem, ProjectItem } from "./projectsData";
 
 function ArrowIcon() {
@@ -23,17 +24,15 @@ export function ProjectCard({
   parallaxRef?: (el: HTMLAnchorElement | null) => void;
 }) {
   return (
-    <a
+    <Link
       href={item.href}
       className="project-container w-inline-block"
       ref={parallaxRef}
-      target="_blank"
-      rel="noopener noreferrer"
     >
       <div className="project-card-blur-container">
         <div className="project-card">
           <Image
-            src={item.image}
+            src={item.image.src}
             alt=""
             width={item.image.width}
             height={item.image.height}
@@ -57,7 +56,7 @@ export function ProjectCard({
           </div>
         </div>
       </div>
-    </a>
+    </Link>
   );
 }
 
@@ -65,19 +64,14 @@ export function ExploreAllCard({ item }: { item: ExploreAllItem }) {
   return (
     <div className="project-container is-all-projects-button is-home">
       <div className="project-card project-button">
-        <a
-          href={item.href}
-          className="all-projects-button"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
+        <Link href={item.href} className="all-projects-button">
           <h3 className="project-title text-color-white explore-all-button">
             {item.title}
           </h3>
           <div className="project-details-container explore-all-button">
             <ArrowIcon />
           </div>
-        </a>
+        </Link>
       </div>
     </div>
   );

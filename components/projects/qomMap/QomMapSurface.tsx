@@ -9,11 +9,11 @@ import {
   QOM_MAP_SIZE,
 } from "@/lib/qom/mapBounds";
 import { domeHeight } from "@/lib/qom/projection";
-import mapTextureSrc from "@/sources/qom-map-light.jpg";
+import { MEDIA } from "@/lib/media";
 
 export function QomMapSurface() {
   const meshRef = useRef<THREE.Mesh>(null);
-  const texture = useLoader(THREE.TextureLoader, mapTextureSrc.src);
+  const texture = useLoader(THREE.TextureLoader, MEDIA.maps.qomLight);
 
   useLayoutEffect(() => {
     texture.colorSpace = THREE.SRGBColorSpace;

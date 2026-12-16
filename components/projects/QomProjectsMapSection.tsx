@@ -1,9 +1,11 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import { useLayoutEffect } from "react";
+import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useQomMapCanvasGate } from "./qomMap/useQomMapCanvasGate";
+import { QomMapPlaceholder } from "./qomMap/QomMapPlaceholder";
 import {
   PROJECTS_INTRO_EYEBROW,
   PROJECTS_INTRO_HEADING,
@@ -14,10 +16,13 @@ gsap.registerPlugin(ScrollTrigger);
 const QomMapCanvas = dynamic(
   () =>
     import("./qomMap/QomMapCanvas").then((mod) => mod.QomMapCanvas),
-  { ssr: false },
+  { ssr: false, loading: () => <QomMapPlaceholder /> },
 );
 
 export function QomProjectsMapSection() {
+  const stageRef = useRef<HTMLDivElement>(null);
+  const showMapCanvas = useQomMapCanvasGate(stageRef);
+
   useLayoutEffect(() => {
     const refresh = () => ScrollTrigger.refresh();
     refresh();
@@ -46,8 +51,8 @@ export function QomProjectsMapSection() {
         className="qom-projects-track"
         style={{ height: "290vh" }}
       >
-        <div className="qom-projects-stage">
-          <QomMapCanvas />
+        <div ref={stageRef} className="qom-projects-stage">
+          {showMapCanvas ? <QomMapCanvas /> : <QomMapPlaceholder />}
         </div>
       </div>
     </section>
