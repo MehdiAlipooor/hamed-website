@@ -2,9 +2,10 @@ import {
   CONTACT_CTA_DESCRIPTION,
   CONTACT_CTA_EMAIL,
   CONTACT_CTA_PHONE,
+  CONTACT_CTA_PHONE_TEL,
 } from "./contactCtaContent";
 
-const phoneHref = `tel:${CONTACT_CTA_PHONE.replace(/[^\d+]/g, "")}`;
+const phoneHref = `tel:${CONTACT_CTA_PHONE_TEL}`;
 
 export function ContactCtaSection() {
   return (
@@ -15,8 +16,8 @@ export function ContactCtaSection() {
     >
       <div className="contact-cta-inner">
         <h2 id="contact-cta-heading" className="contact-cta-heading">
-          <span className="contact-cta-heading-solid">Contact With</span>
-          <span className="contact-cta-heading-outline"> Us.</span>
+          <span className="contact-cta-heading-solid">تماس با</span>
+          <span className="contact-cta-heading-outline"> ما</span>
         </h2>
 
         <div className="contact-cta-foot">

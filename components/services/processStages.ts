@@ -4,7 +4,7 @@ import processImage2 from "@/sources/project-2.jpg";
 import processImage3 from "@/sources/project-3.jpg";
 import processImage4 from "@/sources/hero (2).jpg";
 
-export const PROCESS_SECTION_LABEL = "P-300 · How a project runs";
+export const PROCESS_SECTION_LABEL = "پ-۳۰۰ · مسیر اجرای پروژه";
 
 export type ProcessStage = {
   badge: string;
@@ -16,46 +16,45 @@ export type ProcessStage = {
   imageAlt: string;
 };
 
-/** Scroll-driven stages — headline replaces the template scale number animation */
 export const PROCESS_STAGES: ProcessStage[] = [
   {
-    badge: "1:500",
-    meta: "Stage 1 · weeks 1 to 4",
-    headline: "Walk the site first",
-    title: "Site and brief",
+    badge: "۱:۵۰۰",
+    meta: "مرحله ۱ · هفته‌های ۱ تا ۴",
+    headline: "اول از زمین شروع می‌کنیم",
+    title: "بازدید و نیازسنجی",
     description:
-      "We walk the land with you, measure the sun and the neighbours, and agree a budget before any drawing starts.",
+      "همراه شما زمین را می‌پیماییم، نور و همسایگی را می‌سنجیم و قبل از هر ترسیمی بودجه را مشخص می‌کنیم.",
     image: processImage1,
-    imageAlt: "Architectural sketchbook with a house drawing on concrete",
+    imageAlt: "طراحی اولیه ساختمان روی میز کار",
   },
   {
-    badge: "1:100",
-    meta: "Stage 2 · weeks 5 to 12",
-    headline: "Plans you can walk",
-    title: "Plans you can walk",
+    badge: "۱:۱۰۰",
+    meta: "مرحله ۲ · هفته‌های ۵ تا ۱۲",
+    headline: "نقشه‌های قابل لمس",
+    title: "نقشه‌های قابل لمس",
     description:
-      "Three layouts at 1:100, a card model, and one fixed fee for everything that follows.",
+      "سه چیدمان در مقیاس ۱:۱۰۰، مدل کارتی و یک هزینه ثابت برای ادامه کار.",
     image: processImage2,
-    imageAlt: "Construction plans and scale model on a work table",
+    imageAlt: "نقشه‌های ساختمانی و مدل مقیاس کوچک",
   },
   {
-    badge: "1:20",
-    meta: "Stage 3 · weeks 13 to 26",
-    headline: "Every joint drawn",
-    title: "Every joint drawn",
+    badge: "۱:۲۰",
+    meta: "مرحله ۳ · هفته‌های ۱۳ تا ۲۶",
+    headline: "جزئیات هر اتصال",
+    title: "جزئیات هر اتصال",
     description:
-      "Planning consent, then details at 1:20 so the builder prices what we drew, not what they guess.",
+      "مجوزها، سپس جزئیات در مقیاس ۱:۲۰ تا پیمانکار همان چیزی را قیمت دهد که ترسیم شده، نه حدس خودش.",
     image: processImage3,
-    imageAlt: "Detailed structural drawings and building materials",
+    imageAlt: "جزئیات سازه و مصالح ساخت",
   },
   {
-    badge: "1:1",
-    meta: "Stage 4 · build and handover",
-    headline: "Built at full size",
-    title: "Built at full size",
+    badge: "۱:۱",
+    meta: "مرحله ۴ · اجرا و تحویل",
+    headline: "ساخت در ابعاد واقعی",
+    title: "ساخت در ابعاد واقعی",
     description:
-      "We are on site every week until you hold the keys, and again one year later.",
+      "هر هفته تا زمان تحویل کلید حاضریم، و یک سال بعد دوباره سر می‌زنیم.",
     image: processImage4,
-    imageAlt: "Completed building exterior at dusk",
+    imageAlt: "نمای ساختمان تکمیل‌شده در غروب",
   },
 ] as const;

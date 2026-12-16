@@ -1,34 +1,19 @@
 import type { Metadata } from "next";
-import { Bebas_Neue, Geist, Geist_Mono } from "next/font/google";
+import { fontDana, fontModam } from "@/lib/fonts";
 import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
-const bebasNeue = Bebas_Neue({
-  variable: "--font-bebas",
-  weight: "400",
-  subsets: ["latin"],
-});
-
 export const metadata: Metadata = {
-  title: "BUILDORA — Construction",
+  title: "نوین‌ساز — ساخت‌وساز",
   description:
-    "Let's realize your best building construction. Expert craftsmanship, quality, on time.",
+    "بهترین ساختمان خود را با ما بسازید. کیفیت، مهارت و تحویل به‌موقع.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
-      lang="en"
-      className={`${geistSans.variable} ${geistMono.variable} ${bebasNeue.variable} h-full antialiased`}
+      lang="fa"
+      dir="rtl"
+      className={`${fontDana.variable} ${fontModam.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">{children}</body>
     </html>

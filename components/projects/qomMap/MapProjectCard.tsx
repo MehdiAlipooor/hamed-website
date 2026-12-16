@@ -21,14 +21,14 @@ export function MapProjectCard({
           sizes="132px"
           className="object-cover"
         />
-        <span className="absolute right-2 top-2 font-mono text-[9px] tracking-widest text-white/90">
+        <span className="absolute start-2 top-2 font-mono text-[9px] tracking-wide text-white/90">
           {project.year}
         </span>
         <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent px-2.5 pb-2.5 pt-8">
           <p className="text-xs font-medium leading-snug text-white">
             {project.title}
           </p>
-          <p className="mt-0.5 font-mono text-[8px] tracking-[0.12em] text-white/65 uppercase">
+          <p className="mt-0.5 font-mono text-[8px] tracking-wide text-white/65">
             {project.location}
           </p>
         </div>

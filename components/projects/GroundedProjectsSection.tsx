@@ -20,7 +20,7 @@ export function GroundedProjectsSection() {
     <section
       id="projects"
       className="grounded-projects w-full"
-      aria-label="Featured projects"
+      aria-label="پروژه‌های برجسته"
     >
       <ProjectsIntro />
       <div ref={trackRef} className="project-section-track">

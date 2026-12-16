@@ -29,18 +29,18 @@ export function QomProjectsMapSection() {
     <section
       id="projects"
       className="qom-projects w-full bg-surface-light"
-      aria-label="Projects in Qom"
+      aria-label="پروژه‌های قم"
     >
       <div className="px-[5vw] pt-16 pb-8 md:pt-20 md:pb-10">
-        <p className="text-eye-brow text-xs font-medium tracking-[0.12em] text-ink-muted uppercase">
+        <p className="text-eye-brow text-xs font-medium tracking-wide text-ink-muted">
           {PROJECTS_INTRO_EYEBROW}
         </p>
         <h2 className="mt-4 max-w-2xl text-2xl leading-snug font-medium tracking-tight text-ink md:text-3xl">
           {PROJECTS_INTRO_HEADING}
         </h2>
-        <p className="mt-4 max-w-lg text-sm text-ink-muted">
-          Light map of Qom · scroll to rise above the city and see pinned
-          projects. Map data © OpenStreetMap contributors
+        <p className="mt-4 max-w-lg text-sm leading-relaxed text-ink-muted">
+          نقشه ساده قم؛ با اسکرول بالای شهر بروید و پروژه‌های مشخص‌شده را ببینید.
+          داده نقشه © مشارکت‌کنندگان OpenStreetMap
         </p>
       </div>
 

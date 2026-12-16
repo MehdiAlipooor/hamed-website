@@ -29,10 +29,10 @@ function ProcessCopyPanel({
       <p className="process-headline">{stage.headline}</p>
 
       <div className="mt-10 flex flex-wrap items-center gap-3 md:mt-12">
-        <span className="rounded-sm bg-surface-dark px-2 py-1 font-mono text-[11px] font-medium tracking-wide text-ink-on-dark uppercase md:text-xs">
+        <span className="rounded-sm bg-surface-dark px-2 py-1 font-mono text-[11px] font-medium tracking-wide text-ink-on-dark md:text-xs">
           {stage.badge}
         </span>
-        <span className="font-mono text-[11px] tracking-[0.14em] text-ink-muted uppercase md:text-xs">
+        <span className="font-mono text-[11px] tracking-wide text-ink-muted md:text-xs">
           {stage.meta}
         </span>
       </div>
@@ -89,7 +89,7 @@ export function ProjectProcessSection() {
     <section
       id="services"
       className="project-process w-full"
-      aria-label="How a project runs"
+      aria-label="مسیر اجرای پروژه"
     >
       <div
         ref={trackRef}
@@ -104,7 +104,7 @@ export function ProjectProcessSection() {
                   className="inline-block size-2 shrink-0 bg-hero-accent"
                   aria-hidden
                 />
-                <span className="font-mono text-[11px] tracking-[0.12em] text-ink-muted uppercase md:text-xs">
+                <span className="font-mono text-[11px] tracking-wide text-ink-muted md:text-xs">
                   {PROCESS_SECTION_LABEL}
                 </span>
               </div>

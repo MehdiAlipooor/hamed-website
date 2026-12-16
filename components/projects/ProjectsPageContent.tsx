@@ -12,7 +12,7 @@ export function ProjectsPageContent() {
         className="px-[5vw] pt-16 pb-10 md:pt-20 md:pb-14"
         aria-labelledby="projects-page-heading"
       >
-        <p className="text-eye-brow text-xs font-medium tracking-[0.12em] text-ink-muted uppercase">
+        <p className="text-eye-brow text-xs font-medium tracking-wide text-ink-muted">
           {PROJECTS_INTRO_EYEBROW}
         </p>
         <h1
@@ -21,9 +21,9 @@ export function ProjectsPageContent() {
         >
           {PROJECTS_INTRO_HEADING}
         </h1>
-        <p className="mt-4 max-w-lg text-sm text-ink-muted">
-          Builds across Qom — explore each project below. Map data © OpenStreetMap
-          contributors.
+        <p className="mt-4 max-w-lg text-sm leading-relaxed text-ink-muted">
+          پروژه‌های ما در قم — جزئیات هر کار را در ادامه ببینید. داده نقشه ©
+          مشارکت‌کنندگان OpenStreetMap
         </p>
       </section>
 

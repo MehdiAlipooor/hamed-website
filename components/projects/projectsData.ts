@@ -23,42 +23,42 @@ export type ExploreAllItem = {
 
 export type GalleryItem = ProjectItem | ExploreAllItem;
 
-export const PROJECTS_INTRO_EYEBROW = "Our Builds";
+export const PROJECTS_INTRO_EYEBROW = "پروژه‌های ما";
 
 export const PROJECTS_INTRO_HEADING =
-  "Good buildings don't shout. They settle into their surroundings, age gracefully, and make the people inside them feel at ease. These projects are our attempt at exactly that.";
+  "ساختمان‌های خوب فریاد نمی‌زنند؛ در محیط خود جا می‌گیرند، با آرامش کهنه می‌شوند و به ساکنان‌شان آرامش می‌دهند. این پروژه‌ها تلاش ماست برای همین هدف.";
 
 export const GALLERY_ITEMS: GalleryItem[] = [
   {
     kind: "project",
-    href: "https://www.grounded2026.com/projects/karri-valley-retreat",
-    title: "Karri Valley Retreat",
-    location: "Pemberton, WA",
-    category: "Residential Property",
+    href: "/projects",
+    title: "مجتمع مسکونی باغ‌مهدی",
+    location: "قم",
+    category: "مسکونی",
     image: projectImage1,
     variant: "default",
   },
   {
     kind: "project",
-    href: "https://www.grounded2026.com/projects/the-dune-house",
-    title: "The Dune House",
-    location: "Lancelin, WA",
-    category: "Residential Property",
+    href: "/projects",
+    title: "ویلای شهری صفائیه",
+    location: "قم",
+    category: "مسکونی",
     image: projectImage2,
     variant: "default",
   },
   {
     kind: "project",
-    href: "https://www.grounded2026.com/projects/swan-valley-studio",
-    title: "Swan Valley Studio",
-    location: "Swan Valley, WA",
-    category: "Residential Property",
+    href: "/projects",
+    title: "استودیو معماری پردیسان",
+    location: "قم",
+    category: "تجاری و مسکونی",
     image: projectImage3,
     variant: "default",
   },
   {
     kind: "explore",
-    href: "https://www.grounded2026.com/builds",
-    title: "Explore All Projects",
+    href: "/projects",
+    title: "مشاهده همه پروژه‌ها",
   },
 ];

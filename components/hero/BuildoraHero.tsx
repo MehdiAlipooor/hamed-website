@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { useRef } from "react";
 import { AnimatedIntro } from "@/components/intro/AnimatedIntro";
 import { ContactCtaSection } from "@/components/contact/ContactCtaSection";
@@ -11,12 +12,12 @@ import heroImage from "@/sources/hero.jpg";
 import { useHeroScroll } from "./useHeroScroll";
 
 const navLinks = [
-  "PROJECTS",
-  "SERVICES",
-  "ABOUT US",
-  "CARRER",
-  "NEWS",
-  "CONTACTS",
+  { label: "پروژه‌ها", href: "#projects" },
+  { label: "خدمات", href: "#services" },
+  { label: "درباره ما", href: "#about" },
+  { label: "همکاری", href: "#careers" },
+  { label: "اخبار", href: "#news" },
+  { label: "تماس", href: "#contact" },
 ] as const;
 
 const backgroundImage = `url("${heroImage.src}")`;
@@ -72,21 +73,27 @@ export function BuildoraHero() {
 
           <nav
             data-hero-fade
-            className="relative z-10 flex flex-col gap-6 px-6 pt-8 md:flex-row md:items-start md:justify-between md:gap-8 md:px-10 md:pt-10 lg:px-12"
+            className="relative z-10 flex flex-col gap-6 px-6 pt-8 md:flex-row md:items-center md:justify-between md:gap-8 md:px-10 md:pt-10 lg:px-12"
           >
             <a
-              href="#"
-              className="font-display text-2xl leading-[0.95] tracking-wide text-white md:text-3xl"
+              href="/"
+              className="inline-block shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
             >
-              BUIL
-              <br />
-              DORA
+              <Image
+                src="/logo.png"
+                alt="نوینو"
+                width={320}
+                height={320}
+                sizes="(min-width: 1024px) 176px, (min-width: 768px) 144px, 112px"
+                className="h-28 w-auto sm:h-32 md:h-36 lg:h-44"
+                priority
+              />
             </a>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[11px] font-medium tracking-[0.2em] text-white/90 md:justify-end md:gap-x-8 md:text-xs">
-              {navLinks.map((label) => (
-                <li key={label}>
+            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[11px] font-medium text-white/90 md:gap-x-8 md:text-xs">
+              {navLinks.map(({ label, href }) => (
+                <li key={href}>
                   <a
-                    href="#"
+                    href={href}
                     className="transition-colors hover:text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
                   >
                     {label}
@@ -102,24 +109,23 @@ export function BuildoraHero() {
           >
             <h1
               id="hero-heading"
-              className="font-display max-w-2xl text-[2.5rem] leading-[0.92] tracking-wide text-white sm:text-5xl md:text-6xl lg:text-[4.25rem]"
+              className="font-display max-w-2xl text-[2.5rem] leading-[1.15] text-white sm:text-5xl md:text-6xl lg:text-[3.5rem]"
             >
-              let&apos;s Realize your best building construction
+              نوینو: کیفیت در ساخت، اعتماد در ماندگاری
             </h1>
 
-            <div className="flex max-w-md flex-col gap-8 lg:ml-auto lg:pb-2">
+            <div className="flex max-w-md flex-col gap-8 lg:ms-auto lg:pb-2">
               <p className="text-sm leading-relaxed text-white/85 md:text-base">
-                We build more than just buildings—we build trust. With expert
-                craftsmanship and a focus on quality, we deliver projects on
-                time, every time.
+                ما فراتر از ساخت بنا، اعتماد می‌سازیم. با تمرکز بر کیفیت و
+                مهارت، پروژه‌ها را هر بار به‌موقع تحویل می‌دهیم.
               </p>
               <a
                 href="#contact"
-                className="group inline-flex items-center gap-4 text-sm font-medium tracking-wide text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+                className="group inline-flex items-center gap-4 text-sm font-medium text-white focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
               >
                 <span className="h-2.5 w-2.5 shrink-0 rounded-full bg-hero-accent" />
                 <span className="border-b border-white/40 pb-1 transition-colors group-hover:border-hero-accent">
-                  Get Consultation
+                  دریافت مشاوره
                 </span>
               </a>
             </div>
@@ -128,7 +134,7 @@ export function BuildoraHero() {
       </div>
 
       <section
-        aria-label="Page content"
+        aria-label="محتوای صفحه"
         className="relative z-10 w-full max-w-none pt-24 md:pt-32"
         style={{
           backgroundColor: surfaceLight,

@@ -12,14 +12,12 @@ export type MapProject = ProjectItem & {
   localY: number;
 };
 
-/** Shrine, ring road, north Qom, southwest district */
 const PROJECT_SITES: Pick<MapProject, "lng" | "lat" | "year">[] = [
-  { lng: 50.8796, lat: 34.6415, year: "2024" },
-  { lng: 50.851, lat: 34.652, year: "2023" },
-  { lng: 50.912, lat: 34.668, year: "2025" },
-  { lng: 50.8295, lat: 34.6318, year: "2022" },
-  /** Lower-center Qom (red-mark area on large layout) */
-  { lng: 50.8715, lat: 34.6112, year: "2021" },
+  { lng: 50.8796, lat: 34.6415, year: "۱۴۰۳" },
+  { lng: 50.851, lat: 34.652, year: "۱۴۰۲" },
+  { lng: 50.912, lat: 34.668, year: "۱۴۰۴" },
+  { lng: 50.8295, lat: 34.6318, year: "۱۴۰۱" },
+  { lng: 50.8715, lat: 34.6112, year: "۱۴۰۰" },
 ];
 
 function withSite(
@@ -29,7 +27,7 @@ function withSite(
   const { x, y } = lngLatToLocal(site.lng, site.lat);
   return {
     ...item,
-    location: "Qom, IR",
+    location: "قم",
     year: site.year,
     lng: site.lng,
     lat: site.lat,
@@ -49,10 +47,10 @@ export const MAP_PROJECTS: MapProject[] = [
   withSite(
     {
       kind: "project",
-      href: "https://www.grounded2026.com/projects/karri-valley-retreat",
-      title: "Courtyard Residence",
-      location: "Qom, IR",
-      category: "Residential Property",
+      href: "/projects",
+      title: "اقامتگاه حیاط‌دار",
+      location: "قم",
+      category: "مسکونی",
       image: projectImage1,
       variant: "default",
     },
@@ -61,10 +59,10 @@ export const MAP_PROJECTS: MapProject[] = [
   withSite(
     {
       kind: "project",
-      href: "https://www.grounded2026.com/projects/the-dune-house",
-      title: "South Plaza Residence",
-      location: "Qom, IR",
-      category: "Residential Property",
+      href: "/projects",
+      title: "مجتمع میدان جنوب",
+      location: "قم",
+      category: "مسکونی",
       image: projectImage2,
       variant: "default",
     },

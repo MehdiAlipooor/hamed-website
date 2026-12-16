@@ -10,7 +10,7 @@ function ArrowIcon() {
       fill="currentColor"
       aria-hidden
     >
-      <path d="m11.293 17.293 1.414 1.414L19.414 12l-6.707-6.707-1.414 1.414L15.586 11H6v2h9.586z" />
+      <path d="m12.707 17.293-1.414 1.414L4.586 12l6.707-6.707 1.414 1.414L8.414 11H18v2H8.414z" />
     </svg>
   );
 }
@@ -48,10 +48,10 @@ export function ProjectCard({
             <h3 className="project-title home text-color-white">{item.title}</h3>
           </div>
           <div className="project-details-container">
-            <div className="text-eye-brow text-align-right text-color-white">
+            <div className="text-eye-brow text-align-end text-color-white">
               {item.location}
             </div>
-            <div className="text-eye-brow text-align-right text-color-grey">
+            <div className="text-eye-brow text-align-end text-color-grey">
               {item.category}
             </div>
           </div>
