@@ -28,7 +28,7 @@ export function QomProjectsMapSection() {
   return (
     <section
       id="projects"
-      className="qom-projects w-full bg-surface-light"
+      className="qom-projects w-full bg-surface-light mt-20"
       aria-label="پروژه‌های قم"
     >
       <div className="px-[5vw] pt-16 pb-8 md:pt-20 md:pb-10">
@@ -39,8 +39,6 @@ export function QomProjectsMapSection() {
           {PROJECTS_INTRO_HEADING}
         </h2>
         <p className="mt-4 max-w-lg text-sm leading-relaxed text-ink-muted">
-          نقشه ساده قم؛ با اسکرول بالای شهر بروید و پروژه‌های مشخص‌شده را ببینید.
-          داده نقشه © مشارکت‌کنندگان OpenStreetMap
         </p>
       </div>
 

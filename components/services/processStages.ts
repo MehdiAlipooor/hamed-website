@@ -1,8 +1,7 @@
 import type { StaticImageData } from "next/image";
-import processImage1 from "@/sources/project-1.jpg";
-import processImage2 from "@/sources/project-2.jpg";
-import processImage3 from "@/sources/project-3.jpg";
-import processImage4 from "@/sources/hero (2).jpg";
+import processImage1 from "@/sources/services/srevices (1).webp";
+import processImage2 from "@/sources/services/srevices (2).webp";
+import processImage3 from "@/sources/services/srevices (3).webp";
 
 export const PROCESS_SECTION_LABEL = "پ-۳۰۰ · مسیر اجرای پروژه";
 
@@ -46,15 +45,5 @@ export const PROCESS_STAGES: ProcessStage[] = [
       "مجوزها، سپس جزئیات در مقیاس ۱:۲۰ تا پیمانکار همان چیزی را قیمت دهد که ترسیم شده، نه حدس خودش.",
     image: processImage3,
     imageAlt: "جزئیات سازه و مصالح ساخت",
-  },
-  {
-    badge: "۱:۱",
-    meta: "مرحله ۴ · اجرا و تحویل",
-    headline: "ساخت در ابعاد واقعی",
-    title: "ساخت در ابعاد واقعی",
-    description:
-      "هر هفته تا زمان تحویل کلید حاضریم، و یک سال بعد دوباره سر می‌زنیم.",
-    image: processImage4,
-    imageAlt: "نمای ساختمان تکمیل‌شده در غروب",
   },
 ] as const;

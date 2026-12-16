@@ -5,7 +5,7 @@ import { useLayoutEffect, useRef, useState } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import {
-  PROCESS_SECTION_LABEL,
+  // PROCESS_SECTION_LABEL,
   PROCESS_STAGES,
   type ProcessStage,
 } from "./processStages";
@@ -29,12 +29,12 @@ function ProcessCopyPanel({
       <p className="process-headline">{stage.headline}</p>
 
       <div className="mt-10 flex flex-wrap items-center gap-3 md:mt-12">
-        <span className="rounded-sm bg-surface-dark px-2 py-1 font-mono text-[11px] font-medium tracking-wide text-ink-on-dark md:text-xs">
+        {/* <span className="rounded-sm bg-surface-dark px-2 py-1 font-mono text-[11px] font-medium tracking-wide text-ink-on-dark md:text-xs">
           {stage.badge}
         </span>
         <span className="font-mono text-[11px] tracking-wide text-ink-muted md:text-xs">
           {stage.meta}
-        </span>
+        </span> */}
       </div>
 
       {stage.title !== stage.headline ? (
@@ -51,17 +51,24 @@ function ProcessCopyPanel({
   );
 }
 
+const STAGE_COUNT = PROCESS_STAGES.length;
+
 export function ProjectProcessSection() {
   const trackRef = useRef<HTMLDivElement>(null);
   const [activeIndex, setActiveIndex] = useState(0);
-  const stage = PROCESS_STAGES[activeIndex] ?? PROCESS_STAGES[0];
+  const safeIndex = Math.min(activeIndex, STAGE_COUNT - 1);
+  const stage = PROCESS_STAGES[safeIndex] ?? PROCESS_STAGES[0];
+
+  useLayoutEffect(() => {
+    setActiveIndex((prev) => Math.min(prev, STAGE_COUNT - 1));
+  }, [STAGE_COUNT]);
 
   useLayoutEffect(() => {
     const track = trackRef.current;
-    if (!track) return;
+    if (!track || STAGE_COUNT === 0) return;
 
     if (prefersReducedMotion()) {
-      setActiveIndex(PROCESS_STAGES.length - 1);
+      setActiveIndex(STAGE_COUNT - 1);
       return;
     }
 
@@ -70,20 +77,21 @@ export function ProjectProcessSection() {
       start: "top top",
       end: "bottom bottom",
       onUpdate: (self) => {
+        const progress = Math.min(1, Math.max(0, self.progress));
         const idx = Math.min(
-          PROCESS_STAGES.length - 1,
-          Math.floor(self.progress * PROCESS_STAGES.length),
+          STAGE_COUNT - 1,
+          Math.floor(progress * STAGE_COUNT),
         );
         setActiveIndex(idx);
       },
     });
 
+    ScrollTrigger.refresh();
+
     return () => {
       trigger.kill();
     };
-  }, []);
-
-  const stageCount = PROCESS_STAGES.length;
+  }, [STAGE_COUNT]);
 
   return (
     <section
@@ -94,7 +102,7 @@ export function ProjectProcessSection() {
       <div
         ref={trackRef}
         className="project-process-track"
-        style={{ height: `${stageCount * 100}vh` }}
+        style={{ height: `${STAGE_COUNT * 100}vh` }}
       >
         <div className="project-process-sticky">
           <div className="project-process-grid">
@@ -104,13 +112,13 @@ export function ProjectProcessSection() {
                   className="inline-block size-2 shrink-0 bg-hero-accent"
                   aria-hidden
                 />
-                <span className="font-mono text-[11px] tracking-wide text-ink-muted md:text-xs">
+                {/* <span className="font-mono text-[11px] tracking-wide text-ink-muted md:text-xs">
                   {PROCESS_SECTION_LABEL}
-                </span>
+                </span> */}
               </div>
 
               <div className="mt-10 md:mt-14">
-                <ProcessCopyPanel stage={stage} fadeKey={activeIndex} />
+                <ProcessCopyPanel stage={stage} fadeKey={safeIndex} />
               </div>
             </div>
 
@@ -118,7 +126,7 @@ export function ProjectProcessSection() {
               {PROCESS_STAGES.map((item, index) => (
                 <figure
                   key={item.badge}
-                  className={`process-visual-layer ${index === activeIndex ? "is-active" : ""}`}
+                  className={`process-visual-layer ${index === safeIndex ? "is-active" : ""}`}
                 >
                   <Image
                     src={item.image}

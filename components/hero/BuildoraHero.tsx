@@ -8,7 +8,7 @@ import { NovinNosazFooter } from "@/components/footer/NovinNosazFooter";
 import { QomProjectsMapSection } from "@/components/projects/QomProjectsMapSection";
 import { ProjectProcessSection } from "@/components/services/ProjectProcessSection";
 import { themeColors } from "@/lib/theme";
-import heroImage from "@/sources/hero.jpg";
+import heroImage from "@/sources/sample/image (14).jpg";
 import { useHeroScroll } from "./useHeroScroll";
 
 const navLinks = [
@@ -25,7 +25,6 @@ const backgroundImage = `url("${heroImage.src}")`;
 const { surfaceLight } = themeColors;
 const sl = { r: 242, g: 244, b: 247 };
 
-/** Tall, soft fade at top of content — blends hero into surface-light (pixel stops) */
 const contentGradient = `linear-gradient(
   to bottom,
   rgba(${sl.r}, ${sl.g}, ${sl.b}, 0) 0px,
@@ -71,13 +70,10 @@ export function BuildoraHero() {
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/25 to-black/10" />
 
-          <nav
-            data-hero-fade
-            className="relative z-10 flex flex-col gap-6 px-6 pt-8 md:flex-row md:items-center md:justify-between md:gap-8 md:px-10 md:pt-10 lg:px-12"
-          >
+          <nav className="relative z-10 flex flex-col gap-6 px-6 pt-8 md:flex-row md:items-center md:justify-between md:gap-8 md:px-10 md:pt-10 lg:px-12">
             <a
               href="/"
-              className="inline-block shrink-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
+              className="hero-logo-glass inline-block shrink-0 rounded-2xl p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:p-2.5"
             >
               <Image
                 src="/logo.png"
@@ -89,7 +85,10 @@ export function BuildoraHero() {
                 priority
               />
             </a>
-            <ul className="flex flex-wrap gap-x-5 gap-y-2 text-[11px] font-medium text-white/90 md:gap-x-8 md:text-xs">
+            <ul
+              data-hero-fade
+              className="flex flex-wrap gap-x-5 gap-y-2 text-[11px] font-medium text-white/90 md:gap-x-8 md:text-xs"
+            >
               {navLinks.map(({ label, href }) => (
                 <li key={href}>
                   <a
@@ -109,7 +108,7 @@ export function BuildoraHero() {
           >
             <h1
               id="hero-heading"
-              className="font-display max-w-2xl text-[2.5rem] leading-[1.15] text-white sm:text-5xl md:text-6xl lg:text-[3.5rem]"
+              className="font-display font-black max-w-2xl text-[2.5rem] leading-[1.15] text-white sm:text-5xl md:text-6xl lg:text-[3.5rem]"
             >
               نوینو: کیفیت در ساخت، اعتماد در ماندگاری
             </h1>

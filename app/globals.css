@@ -49,6 +49,15 @@ body.is-projects-dark {
   color: var(--ink-on-dark);
 }
 
+/* Frosted logo — keep outside [data-hero-fade] so scroll opacity does not break backdrop-filter */
+.hero-logo-glass {
+  background-color: #ffffff5c;
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  isolation: isolate;
+  transform: translateZ(0);
+}
+
 /* structureengineering.com.au — animations.css */
 .animated-intro {
   height: 200vh;
