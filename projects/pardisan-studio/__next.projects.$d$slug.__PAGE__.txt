@@ -1,0 +1,44 @@
+1:"$Sreact.fragment"
+2:"/hamed-website/_next/static/chunks/12zzghlqdi8c5.js"
+3:I[39756,["$2"],"default"]
+4:I[37457,["$2"],"default"]
+d:"/hamed-website/_next/static/chunks/0z63kl0jg0pwt.js"
+e:I[22016,["$2","$d"],""]
+f:I[5500,["$2","$d"],"Image"]
+1b:"ViewportBoundary"
+1c:I[97367,["$2"],"$1b"]
+1d:"MetadataBoundary"
+1e:I[97367,["$2"],"$1d"]
+1f:"$Sreact.suspense"
+20:I[27201,["$2"],"IconMark"]
+:HL["/hamed-website/_next/static/chunks/02-0nnxyx8kmh.css","style"]
+:HL["/hamed-website/_next/static/chunks/0w85puzhk4x1v.css","style"]
+6:X
+b:X
+b:C
+c:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"className":"min-h-screen bg-surface-light","children":[[["$","header",null,{"className":"projects-chrome border-b border-ink/8 bg-surface-light","children":["$","div",null,{"className":"projects-page-shell flex items-center justify-between gap-6 py-5 md:py-6","children":[["$","$Le",null,{"href":"/","className":"hero-logo-glass inline-block shrink-0 rounded-2xl p-2 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-hero-accent sm:p-2.5","children":["$","$Lf",null,{"src":"/logo.png","alt":"نوینو","width":320,"height":320,"sizes":"(min-width: 1024px) 160px, (min-width: 768px) 132px, 112px","className":"h-[5.5rem] w-auto sm:h-24 md:h-28 lg:h-32","priority":true}]}],["$","nav",null,{"className":"flex flex-wrap items-center gap-x-6 gap-y-2 text-xs font-medium text-ink-muted md:text-sm","children":[["$","$Le",null,{"href":"/projects","className":"transition-colors hover:text-ink focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-hero-accent","children":"پروژه‌ها"}],["$","$Le",null,{"href":"/projects","className":"text-ink transition-opacity hover:opacity-70 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-hero-accent","children":"همه پروژه‌ها"}]]}]]}]}],["$","article",null,{"children":[["$","div",null,{"className":"projects-detail-hero","children":[["$","$Lf",null,{"src":"/images/projects/project-3.jpg","alt":"","fill":true,"priority":true,"sizes":"100vw","className":"object-cover"}],["$","div",null,{"className":"projects-detail-hero-overlay","aria-hidden":true}],["$","div",null,{"className":"projects-detail-hero-content","children":["$","div",null,{"className":"projects-page-shell","children":[["$","p",null,{"className":"projects-detail-eyebrow","children":"قم، پردیسان"}],["$","h1",null,{"className":"projects-detail-title","children":"استودیو معماری پردیسان"}],["$","p",null,{"className":"projects-detail-facts","children":[["$","span",null,{"children":"تجاری و مسکونی"}],["$","span",null,{"children":"۱۴۰۴"}]]}]]}]}]]}],["$","div",null,{"className":"projects-detail-content projects-page-shell","children":[["$","$Le",null,{"href":"/projects","className":"projects-detail-back","children":["$L10","بازگشت به پروژه‌ها"]}],"$L11","$L12","$L13","$L14",null,"$L15"]}]]}]],"$L16","$L17"]}],["$L18"],"$L19"]}],"p":"$@1a","v":null,"s":"$6"}}]]
+9:[["children",{"s":{"n":"slug","t":"d","k":"pardisan-studio","s":[]},"h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@a","v":"$b","s":"$6"},"c":"$Qc"}]]
+7:[["children",{"s":"projects","h":96,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/hamed-website/_next/static/chunks/0w85puzhk4x1v.css","precedence":"next"}]],["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}]}]]}],"p":"$@8","v":null,"s":"$6"},"c":"$Q9"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/hamed-website/_next/static/chunks/02-0nnxyx8kmh.css","precedence":"next"}],["$","script","script-0",{"src":"/hamed-website/_next/static/chunks/12zzghlqdi8c5.js","async":true}]],["$","html",null,{"lang":"fa","dir":"rtl","className":"JPvvra_variable Sba3ia_variable h-full antialiased","children":["$","body",null,{"className":"min-h-full flex flex-col","children":["$","$L3",null,{"parallelRouterKey":"children","template":["$","$L4",null,{}],"notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]]}]}]}]]}],"p":"$@5","v":null,"s":"$6"},"c":"$Q7"},"h":{"r":["$","$1","h",{"children":[null,["$","$L1c",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1e",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$1f",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"استودیو معماری پردیسان — نوین‌ساز"}],["$","meta","1",{"name":"description","content":"استودیو پردیسان ترکیبی از فضای کار حرفه‌ای و واحد مسکونی مالک است. نمای شفافیت عملکرد را نشان می‌دهد؛ داخل، انعطاف برای جلسات، مدل‌سازی و استراحت حفظ شده است."}],["$","link","2",{"rel":"icon","href":"/hamed-website/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L20","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@21","v":null,"s":"$6"}},"u":"$@22","b":"24mEz1hb2_keZKxt77R_f"}
+23:"NovinNosazFooter"
+24:I[38667,["$2","$d"],"$23"]
+25:I[97367,["$2"],"OutletBoundary"]
+10:["$","span",null,{"aria-hidden":true,"children":"←"}]
+11:["$","h2",null,{"className":"projects-detail-section-title","children":"نمای کلی پروژه"}]
+12:["$","div",null,{"className":"projects-detail-prose","children":[["$","p","استودیو پردیسان ترکیبی ا",{"children":"استودیو پردیسان ترکیبی از فضای کار حرفه‌ای و واحد مسکونی مالک است. نمای شفافیت عملکرد را نشان می‌دهد؛ داخل، انعطاف برای جلسات، مدل‌سازی و استراحت حفظ شده است."}],["$","p","پروژه نمونه‌ای از هم‌افز",{"children":"پروژه نمونه‌ای از هم‌افزایی کار و زندگی در یک بافت در حال رشد است، با تأکید بر آکوستیک، نور مناسب کار و هویت بصری منطقه."}]]}]
+13:["$","hr",null,{"className":"projects-detail-divider"}]
+14:["$","h2",null,{"className":"projects-detail-section-title","children":"فضایی برای ساختن ایده"}]
+15:["$","ul",null,{"className":"projects-detail-highlights","children":[["$","li","فضای استودیو با سقف بلند و نور شمال",{"children":"فضای استودیو با سقف بلند و نور شمال"}],["$","li","واحد مسکونی مجزا با ورودی مستقل",{"children":"واحد مسکونی مجزا با ورودی مستقل"}],["$","li","نمای شیشه و فلز با جزئیات دقیق",{"children":"نمای شیشه و فلز با جزئیات دقیق"}],["$","li","عایق‌بندی صدا برای فضای کار",{"children":"عایق‌بندی صدا برای فضای کار"}],["$","li","هماهنگی کامل نقشه اجرایی و ساخت",{"children":"هماهنگی کامل نقشه اجرایی و ساخت"}]]}]
+16:["$","section",null,{"id":"contact","className":"contact-cta w-full","aria-labelledby":"contact-cta-heading","children":["$","div",null,{"className":"contact-cta-inner","children":[["$","h2",null,{"id":"contact-cta-heading","className":"contact-cta-heading","children":[["$","span",null,{"className":"contact-cta-heading-solid","children":"تماس با"}],["$","span",null,{"className":"contact-cta-heading-outline","children":" ما"}]]}],["$","div",null,{"className":"contact-cta-foot","children":[["$","p",null,{"className":"contact-cta-description","children":"درباره زمین یا ساختمان خود بگویید. ظرف دو روز کاری، اولین برآورد از امکان‌سنجی را برایتان می‌فرستیم."}],["$","p",null,{"className":"contact-cta-channels","children":[["$","a",null,{"href":"mailto:studio@novinnosaz.com","children":"studio@novinnosaz.com"}],["$","span",null,{"className":"contact-cta-sep","aria-hidden":true,"children":"·"}],["$","a",null,{"href":"tel:+982537740000","children":"۰۲۵-۳۷۷۴۰۰۰۰"}]]}]]}]]}]}]
+17:["$","$L24",null,{}]
+18:["$","script","script-0",{"src":"/hamed-website/_next/static/chunks/0z63kl0jg0pwt.js","async":true}]
+19:["$","$L25",null,{"children":["$","$1f",null,{"name":"Next.MetadataOutlet","children":"$@26"}]}]
+6:300
+26:null
+22:true
+6:C
+a:"$undefined"
+8:"$undefined"
+5:"$undefined"
+21:"$undefined"
+1a:"$undefined"

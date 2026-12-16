@@ -1,4 +1,4 @@
-:HL["/hamed-website/_next/static/chunks/0xgs19f_pfb63.css","style"]
+:HL["/hamed-website/_next/static/chunks/02-0nnxyx8kmh.css","style"]
 :HL["/hamed-website/_next/static/media/DanaFaNum_Bold-s.p.10-m38-49d0hu.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/hamed-website/_next/static/media/DanaFaNum_DemiBold-s.p.0bgwwzxq4jnim.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/hamed-website/_next/static/media/DanaFaNum_Medium-s.p.2n_yh-m6q7_q2.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
@@ -9,4 +9,4 @@
 :HL["/hamed-website/_next/static/media/ModamFaNumWeb_Regular-s.p.0ohkj5ued5ppv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 :HL["/hamed-website/_next/static/media/ModamFaNumWeb_SemiBold-s.p.25165ene7dlm6.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 1:[["children",{"s":"__PAGE__","h":160}]]
-0:{"b":"qzOlGKYhg2QEzVE3KLvrr","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"24mEz1hb2_keZKxt77R_f","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
